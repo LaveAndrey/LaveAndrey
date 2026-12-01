@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Worki4 — bots, automation, algorithms</title>
+<desc id="desc">A dark terminal window introducing Worki4 and his focus on Python, C++ and learning Rust.</desc>
+<rect width="1000" height="280" rx="18" fill="#0d1117"/>
+<rect x="1" y="1" width="998" height="278" rx="17" fill="none" stroke="#30363d" stroke-width="2"/>
+<path d="M1 48H999" stroke="#30363d"/>
+<circle cx="28" cy="25" r="6" fill="#ff7b72"/><circle cx="49" cy="25" r="6" fill="#e3b341"/><circle cx="70" cy="25" r="6" fill="#3fb950"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<text x="925" y="30" font-size="13" text-anchor="end" fill="#8b949e">worki4@github: ~</text>
+<text x="42" y="96" font-size="18" fill="#7ee787">$ whoami</text>
+<text x="40" y="158" font-size="54" font-weight="700" fill="#e6edf3">Worki4<tspan fill="#58a6ff">_</tspan></text>
+<text x="43" y="200" font-size="20" fill="#8b949e">bots / automation / algorithms</text>
+<text x="43" y="242" font-size="16" fill="#58a6ff">Python + C++<tspan fill="#8b949e">    |    learning Rust</tspan></text>
+</g></svg>
